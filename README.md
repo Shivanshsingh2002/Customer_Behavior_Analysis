@@ -1,5 +1,11 @@
 # 📊 Customer Behavior Analysis | End-to-End Data Analytics Project
 
+<p align="center">
+  <img src="Customer_Behavior_Dashboard.png" alt="Customer Behavior Dashboard" width="100%">
+</p>
+
+---
+
 ## 1. Overview
 
 This project demonstrates an end-to-end data analytics workflow, transforming raw data into meaningful business insights using Python, SQL, and Power BI.
@@ -60,37 +66,33 @@ The project covers the complete analytics lifecycle, from data loading and clean
 - Developed charts and slicers.
 - Designed an interactive dashboard to communicate business insights.
 
-## 5. Dashboard Preview
+## 5. Dashboard Highlights
 
 The Power BI dashboard provides an interactive view of important customer metrics, purchasing trends, and behavioral patterns.
 
-### Dashboard Highlights
+### Key Performance Indicators (KPIs)
+- Number of Customers
+- Average Purchase Amount
+- Average Review Rating
 
-- **Key Performance Indicators (KPIs):**
-  - Number of Customers
-  - Average Purchase Amount
-  - Average Review Rating
+### Visualizations
 - Customer Subscription Status Analysis
 - Revenue by Category
 - Sales by Category
 - Sales by Age Group
 - Revenue by Age Group
-- Interactive Filters:
-  - Subscription Status
-  - Gender
-  - Category
-  - Shipping Type
 
-### Power BI Dashboard
-
-![Customer Behavior Dashboard](Customer_Behavior_Dashboard.png)
+### Interactive Filters
+- Subscription Status
+- Gender
+- Category
+- Shipping Type
 
 ## 6. Key Results & Insights
 
 The analysis focuses on identifying meaningful customer behavior patterns and generating actionable business insights.
 
 ### Key Findings
-
 - Identified important customer purchasing trends.
 - Analyzed customer behavior across different product categories.
 - Examined subscription patterns among customers.
@@ -119,7 +121,6 @@ Customer_Behavior_Analysis/
 ## 8. How to Run
 
 ### Prerequisites
-
 - Python 3.x
 - Jupyter Notebook
 - SQL database (compatible with your SQL queries)
