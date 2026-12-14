@@ -10,9 +10,9 @@ The project covers the complete analytics lifecycle, from data loading and clean
 
 ## 2. Dataset
 
-- **Dataset Name:** Customer Behavior Analysis
-- **File Format:** CSV / Excel
-- **Description:** The dataset contains customer-related information used to analyze purchasing patterns, preferences, and behavioral trends.
+- **Dataset Name:** Customer Shopping Behavior
+- **File Format:** CSV
+- **Description:** The dataset contains customer-related information used to analyze purchasing patterns, preferences, subscription status, product categories, and shopping behavior.
 - **Objective:** Extract meaningful insights and identify important customer trends to support data-driven decision-making.
 
 ## 3. Tools & Technologies
@@ -22,7 +22,7 @@ The project covers the complete analytics lifecycle, from data loading and clean
 | Python | Data loading, cleaning, and analysis |
 | Pandas & NumPy | Data manipulation and preprocessing |
 | Matplotlib & Seaborn | Exploratory Data Analysis (EDA) |
-| PostgreSQL / MySQL / SQL Server | Database management and SQL analysis |
+| SQL | Data querying and business analysis |
 | Power BI | Interactive dashboard development |
 | Microsoft Excel | Data inspection and validation |
 | Git & GitHub | Version control and project documentation |
@@ -48,7 +48,7 @@ The project covers the complete analytics lifecycle, from data loading and clean
 - Prepared a clean dataset for further analysis.
 
 ### Step 4: SQL Analysis
-- Loaded the cleaned dataset into PostgreSQL / MySQL / SQL Server.
+- Loaded the dataset into a SQL database.
 - Performed data analysis using SQL queries.
 - Used JOINs, GROUP BY, subqueries, CTEs, and window functions.
 - Answered business questions using structured queries.
@@ -57,7 +57,7 @@ The project covers the complete analytics lifecycle, from data loading and clean
 ### Step 5: Power BI Dashboard
 - Connected Power BI to the analyzed dataset.
 - Created meaningful KPIs and interactive visualizations.
-- Developed charts, tables, and slicers.
+- Developed charts and slicers.
 - Designed an interactive dashboard to communicate business insights.
 
 ## 5. Dashboard Preview
@@ -65,49 +65,53 @@ The project covers the complete analytics lifecycle, from data loading and clean
 The Power BI dashboard provides an interactive view of important customer metrics, purchasing trends, and behavioral patterns.
 
 ### Dashboard Highlights
-- Key Performance Indicators (KPIs)
-- Customer purchasing behavior analysis
-- Customer segmentation and category-wise comparisons
-- Sales and revenue trends
-- Interactive filters and slicers
-- Business insights and recommendations
 
-![Power BI Dashboard](images/dashboard.png)
+- **Key Performance Indicators (KPIs):**
+  - Number of Customers
+  - Average Purchase Amount
+  - Average Review Rating
+- Customer Subscription Status Analysis
+- Revenue by Category
+- Sales by Category
+- Sales by Age Group
+- Revenue by Age Group
+- Interactive Filters:
+  - Subscription Status
+  - Gender
+  - Category
+  - Shipping Type
+
+### Power BI Dashboard
+
+![Customer Behavior Dashboard](Customer_Behavior_Dashboard.png)
 
 ## 6. Key Results & Insights
 
 The analysis focuses on identifying meaningful customer behavior patterns and generating actionable business insights.
 
 ### Key Findings
+
 - Identified important customer purchasing trends.
-- Analyzed customer behavior across different categories.
-- Discovered relationships between customer attributes and purchasing patterns.
+- Analyzed customer behavior across different product categories.
+- Examined subscription patterns among customers.
+- Compared sales and revenue across different age groups.
 - Evaluated business performance using SQL-based metrics.
 - Presented findings through an interactive Power BI dashboard.
 
-**Business Recommendations:** Based on the analytical findings, recommendations are provided to improve customer engagement, understand purchasing preferences, and support better business decisions.
+### Business Recommendations
+
+Based on the analytical findings, recommendations can help improve customer engagement, understand purchasing preferences, and support better business decisions.
 
 ## 7. Project Structure
 
 ```text
 Customer_Behavior_Analysis/
 │
-├── Dataset/
-│   └── raw_data.csv
-│
-├── Python/
-│   ├── data_loading.ipynb
-│   ├── EDA.ipynb
-│   └── data_cleaning.ipynb
-│
-├── SQL/
-│   └── analysis_queries.sql
-│
-├── PowerBI/
-│   └── dashboard.pbix
-│
-├── images/
-│   └── dashboard.png
+├── Customer_Behavior_Dashboard.png
+├── Customer_Shopping_Behavior_Analysis.ipynb
+├── customer_behavior.sql
+├── customer_shopping_behavior.csv
+├── dashboard_customer_behavior.pbix
 │
 └── README.md
 ```
@@ -115,9 +119,10 @@ Customer_Behavior_Analysis/
 ## 8. How to Run
 
 ### Prerequisites
+
 - Python 3.x
 - Jupyter Notebook
-- PostgreSQL / MySQL / SQL Server
+- SQL database (compatible with your SQL queries)
 - Power BI Desktop
 
 ### Step 1: Clone the Repository
@@ -138,35 +143,31 @@ cd Customer_Behavior_Analysis
 pip install pandas numpy matplotlib seaborn sqlalchemy jupyter
 ```
 
-### Step 4: Run Python Notebooks
+### Step 4: Run the Python Notebook
 
 ```bash
 jupyter notebook
 ```
 
-Run the notebooks in the following order:
-
-1. Data Loading
-2. Exploratory Data Analysis
-3. Data Cleaning & Feature Engineering
+Open `Customer_Shopping_Behavior_Analysis.ipynb` and execute the notebook cells.
 
 ### Step 5: Perform SQL Analysis
 
 - Create a database in your preferred SQL platform.
-- Import the cleaned dataset.
-- Execute the SQL queries available in the `SQL` folder.
+- Import the customer shopping behavior dataset.
+- Execute the SQL queries available in `customer_behavior.sql`.
 
 ### Step 6: Open Power BI Dashboard
 
-- Open the `.pbix` file using Power BI Desktop.
-- Configure the database connection if required.
-- Refresh the dataset to explore the dashboard.
+- Open `dashboard_customer_behavior.pbix` using Power BI Desktop.
+- Configure the data source if required.
+- Refresh the dataset to explore the interactive dashboard.
 
 ## 9. Author
 
 **Shivansh Singh**
 
-Aspiring Data Analyst | Python | SQL | Power BI
+Data Analyst | Python | SQL | Power BI
 
 - **GitHub:** [Shivansh Singh](https://github.com/Shivanshsingh2002)
 - **LinkedIn:** [Shivansh Singh](https://www.linkedin.com/in/shivansh-singh-088649240/)
